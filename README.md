@@ -1,2 +1,3 @@
-# ds-2027-syncing-with-feature-services
-ds-2027-syncing-with-feature-services
+# Syncing with Feature Services - 2027 Esri Developer & Technology Summit
+
+Under construction - more content to come!
